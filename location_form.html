@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>{{ action }} Location</h3>
+<form method="post">
+  {{ form.hidden_tag() }}
+  <div class="mb-3">
+    {{ form.location_id.label }} {{ form.location_id(class_="form-control", readonly=readonly) }}
+  </div>
+  <div class="mb-3">
+    {{ form.name.label }} {{ form.name(class_="form-control", readonly=readonly) }}
+  </div>
+  {% if not readonly %}
+    <button class="btn btn-success" type="submit">Save</button>
+  {% endif %}
+  <a class="btn btn-secondary" href="{{ url_for('locations') }}">Back</a>
+</form>
+{% endblock %}
