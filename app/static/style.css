@@ -1,0 +1,29 @@
+.nav-bar {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-btn {
+    padding: 10px 18px;
+    border-radius: 8px;
+    background-color: #1e68ff;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-btn:hover {
+    opacity: 0.9;
+}
+
+.nav-btn.active {
+    background-color: #6c757d !important;
+}
+
+.report-btn {
+    background-color: #198754 !important;
+}
+
+.active-report {
+    border: 2px solid #0a5030;
+}

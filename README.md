@@ -1,15 +1,14 @@
-# Inventory Management - Flask
+# Inventory Management Web Application (Flask)
 
-Simple inventory management app built with Flask + SQLAlchemy.
+This project allows you to manage products, locations, and product movements between warehouses.
 
 ## Features
-- CRUD for Products and Locations
-- Record Product Movements (incoming / outgoing / transfer)
-- Balance report showing product quantity per location
+- Add / View Products
+- Add / View Locations
+- Add / View Product Movements
+- Auto-calc Stock Report for each Product at each Location
 
-## Run locally
-1. Create venv & install:
-   ```bash
-   python -m venv venv
-   source venv/bin/activate         # or venv\Scripts\activate on Windows
-   pip install -r requirements.txt
+## Tech Stack
+- Python
+- Flask
+- SQLite

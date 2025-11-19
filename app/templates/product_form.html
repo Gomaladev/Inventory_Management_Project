@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>{{ 'Edit Product' if product else 'Add Product' }}</h3>
+
+<form method="POST">
+
+    {% if not product %}
+    <input class="form-control mb-2" name="product_id" placeholder="Product ID" required>
+    {% endif %}
+
+    <input class="form-control mb-2" name="name" placeholder="Product Name"
+           value="{{ product.name if product else '' }}" required>
+
+    <button class="btn btn-success">Save</button>
+</form>
+{% endblock %}

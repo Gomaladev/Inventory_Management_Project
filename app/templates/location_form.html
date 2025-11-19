@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>{{ 'Edit Location' if location else 'Add Location' }}</h3>
+
+<form method="POST">
+
+    {% if not location %}
+    <input class="form-control mb-2" name="location_id" placeholder="Location ID" required>
+    {% endif %}
+
+    <input class="form-control mb-2" name="name" placeholder="Location Name"
+           value="{{ location.name if location else '' }}" required>
+
+    <button class="btn btn-success">Save</button>
+</form>
+{% endblock %}

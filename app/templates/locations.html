@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Locations</h3>
+
+<a href="/locations/add" class="btn btn-success mb-3">Add Location</a>
+
+<table class="table table-bordered">
+    <tr>
+        <th>ID</th><th>Name</th><th>Actions</th>
+    </tr>
+    {% for l in locations %}
+    <tr>
+        <td>{{ l.location_id }}</td>
+        <td>{{ l.name }}</td>
+        <td>
+            <a class="btn btn-warning btn-sm" href="/locations/edit/{{ l.location_id }}">Edit</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
